@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Münze werfen</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <img src="icons/icon32.png" alt="" width="24" height="24">
+    <span>Münze werfen</span>
+  </header>
+
+  <main>
+    <div class="stage" id="stage" role="button" tabindex="0" aria-label="Münze werfen">
+      <div class="coin" id="coin">
+        <div class="face kopf">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="40" class="ring"/>
+            <path class="emboss" d="M58 28c-9-4-21 1-23 12-1 5 0 8-2 11l-5 6c-1 2 0 3 2 3h4c0 3-1 6 1 8 2 3 7 2 10 2v8h16V68c6-4 9-11 8-19-1-10-4-17-11-21z"/>
+          </svg>
+          <span class="label">KOPF</span>
+        </div>
+        <div class="face zahl">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="40" class="ring"/>
+            <text x="50" y="66" text-anchor="middle" class="num">1</text>
+          </svg>
+          <span class="label">ZAHL</span>
+        </div>
+      </div>
+      <div class="shadow" id="shadow"></div>
+    </div>
+
+    <div class="result" id="result" aria-live="polite">Bereit?</div>
+
+    <button id="flipBtn" class="flip">Münze werfen</button>
+    <div class="hint">oder Leertaste drücken</div>
+
+    <section class="stats">
+      <div class="stat"><b id="kopfN">0</b><span>Kopf <em id="kopfP">0%</em></span></div>
+      <div class="stat"><b id="zahlN">0</b><span>Zahl <em id="zahlP">0%</em></span></div>
+      <div class="stat"><b id="totalN">0</b><span>Würfe</span></div>
+    </section>
+
+    <div class="history-row">
+      <div class="history" id="history" aria-label="Letzte Würfe"></div>
+      <button id="resetBtn" class="link-btn" title="Statistik zurücksetzen">Zurücksetzen</button>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <a href="https://muenzewerfen.online/?utm_source=extension&amp;utm_medium=popup&amp;utm_campaign=muenze-werfen" target="_blank" rel="noopener">Mehr auf muenzewerfen.online →</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
